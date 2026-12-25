@@ -1,0 +1,12 @@
+research/references/
+target/
+.venv/
+.godot/
+__pycache__/
+.DS_Store
+cad/parts.csv
+godot/assets/
+cad/out/
+fea/out/
+renders/
+.backup-before-realism/
